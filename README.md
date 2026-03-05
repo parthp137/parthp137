@@ -123,9 +123,3 @@
 </div>
 
 ---
-
-## ❤️ Support
-
-<p align="center">
-If you find my projects useful or interesting, feel free to ⭐ my repositories.
-</p>
