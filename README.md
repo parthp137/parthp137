@@ -28,8 +28,8 @@
 
 <p align="left">
 
-  <a href="https://github.com/parthp137">
-    <img src="https://img.shields.io/badge/GitHub-1A1A1A?style=for-the-badge&logoColor=white" />
+  <a href="https://parthp137.github.io/Portfolio/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-1A1A1A?style=for-the-badge&logoColor=white" />
   </a>
 
   <a href="https://www.linkedin.com/in/parth-patwardhan-3a8410338">
